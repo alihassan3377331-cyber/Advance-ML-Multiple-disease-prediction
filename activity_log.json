@@ -1,0 +1,64 @@
+{
+  "activities": [
+    {
+      "timestamp": "2026-05-13T00:06:02.099405",
+      "user": "unknown",
+      "action": "LOGIN_FAILED",
+      "details": "Unknown user: jawad"
+    },
+    {
+      "timestamp": "2026-05-13T00:06:47.662761",
+      "user": "admin",
+      "action": "USER_REGISTERED",
+      "details": "User jawad registered"
+    },
+    {
+      "timestamp": "2026-05-13T00:06:54.580608",
+      "user": "jawad",
+      "action": "LOGIN_FAILED",
+      "details": "Invalid password"
+    },
+    {
+      "timestamp": "2026-05-13T00:07:03.934237",
+      "user": "jawad",
+      "action": "LOGIN",
+      "details": "Successful login"
+    },
+    {
+      "timestamp": "2026-05-13T00:11:05.275952",
+      "user": "jawad",
+      "action": "LOGIN",
+      "details": "Successful login"
+    },
+    {
+      "timestamp": "2026-05-13T08:41:51.968007",
+      "user": "unknown",
+      "action": "LOGIN_FAILED",
+      "details": "Unknown user: Ali hassan"
+    },
+    {
+      "timestamp": "2026-05-13T08:42:01.581040",
+      "user": "unknown",
+      "action": "LOGIN_FAILED",
+      "details": "Unknown user: Ali hassan"
+    },
+    {
+      "timestamp": "2026-05-13T11:29:51.645850",
+      "user": "admin",
+      "action": "USER_REGISTERED",
+      "details": "User ali registered"
+    },
+    {
+      "timestamp": "2026-05-13T11:30:10.636803",
+      "user": "ali",
+      "action": "LOGIN",
+      "details": "Successful login"
+    },
+    {
+      "timestamp": "2026-05-13T13:07:05.352593",
+      "user": "ali",
+      "action": "LOGIN",
+      "details": "Successful login"
+    }
+  ]
+}
